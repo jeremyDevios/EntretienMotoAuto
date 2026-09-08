@@ -1,0 +1,22 @@
+{
+  "images": [
+    {
+      "filename": "MotoFull-Sportive2-1.png",
+      "idiom": "universal"
+    },
+    {
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ],
+      "filename": "MotoFull-Sportive2.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
